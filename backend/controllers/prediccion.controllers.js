@@ -1,6 +1,6 @@
-import { Tabla } from "../models/prediccion.model.js";
+import { tabla } from "../models/prediccion.model.js";
 
-Tabla.create({
+tabla({
   nombre: "Carlos Mendoza Castro",
   matricula: 234679,
   materias: "Fisica, Matematicas, Ciencias naturales, Educacion fisica",
@@ -100,4 +100,4 @@ Tabla.create({
   Grado: 5,
 });
 
-export const test = () => console.log("Llamando el controlador en app");
+const test = () => console.log("Llamando el controlador en app");
